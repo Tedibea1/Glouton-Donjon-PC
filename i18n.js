@@ -5,7 +5,7 @@
   const pairs = [
   [
     "Glouton Donjon — Copie Valeria",
-    "Glouton Donjon — Valeria Copy"
+    "Glouton Donjon PC"
   ],
   [
     "Exploration, combats… et transformation du corps. Que demander de plus ?",
@@ -847,6 +847,13 @@
       // Preserve player-entered names; only the level suffix is translated.
       rendered = entry.raw === 'Aventurière' ? translate(entry.raw, language) :
         entry.raw.replace(/ \(Niv\.(\d+)\)$/, (_, level) => ' (' + (language === 'en' ? 'Lv.' : 'Niv.') + level + ')');
+    }
+    // Combat log text may contain user-entered names.
+    if (parent.tagName === 'STRONG' && parent.closest('.log-entry') &&
+        /^(Après un passage en salle de remise en forme,|After visiting the recovery room,)/.test(parent.previousSibling?.nodeValue?.trim() || '')) rendered = entry.raw;
+    if (parent.closest('.log-entry') && entry.raw.includes(' passe niveau ')) {
+      const offset = entry.raw.indexOf(' passe niveau ');
+      rendered = entry.raw.slice(0, offset) + translate(entry.raw.slice(offset), language);
     }
     if (parent.id === 'modal-text' && entry.raw.includes(' a été totalement saturée à la salle')) {
       // The first part is a user-entered nickname, not game copy.
