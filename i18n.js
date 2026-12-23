@@ -61,7 +61,7 @@
   ],
   [
     "Points à répartir",
-    "Points to allocate"
+    "Unspent stat points"
   ],
   [
     "Retour",
@@ -209,15 +209,15 @@
   ],
   [
     "Présence hostile",
-    "Hostile presence"
+    "Enemy nearby"
   ],
   [
     "Avancer dans le donjon",
-    "Advance into the dungeon"
+    "Explore the dungeon"
   ],
   [
     "Déclenche combat, coffre ou piège",
-    "Triggers a battle, chest or trap"
+    "Start a battle or encounter a chest or trap"
   ],
   [
     "Se reposer",
@@ -225,7 +225,7 @@
   ],
   [
     "Attends 1 minute pour vider les PS et restaurer l'énergie",
-    "Wait 1 minute to empty SP and restore energy"
+    "Rest for 1 minute to reset SP and restore energy"
   ],
   [
     "Salle de remise en forme",
@@ -241,7 +241,7 @@
   ],
   [
     "Fiable et précise",
-    "Reliable and accurate"
+    "Reliable, accurate strike"
   ],
   [
     "Digérer",
@@ -249,7 +249,7 @@
   ],
   [
     "Libère de l'espace dans ton ventre",
-    "Free up space in your stomach"
+    "Reduces fullness"
   ],
   [
     "Encaisser",
@@ -257,7 +257,7 @@
   ],
   [
     "Réduit la satiété du tour",
-    "Reduces satiety this turn"
+    "Reduces SP gained this turn"
   ],
   [
     "Compétence de classe",
@@ -273,7 +273,7 @@
   ],
   [
     "Lancer la récupération",
-    "Begin recovery"
+    "Start recovery"
   ],
   [
     "Inventaire",
@@ -329,7 +329,7 @@
   ],
   [
     "Aucun bonus affiché",
-    "No bonuses displayed"
+    "No stat bonuses"
   ],
   [
     "Objet",
@@ -349,7 +349,7 @@
   ],
   [
     "Départ",
-    "Starting"
+    "Starter"
   ],
   [
     "Petit Slime",
@@ -465,15 +465,15 @@
   ],
   [
     "Très résistante quand elle encaisse",
-    "Very resilient when blocking"
+    "Takes less damage while blocking"
   ],
   [
     "Critiques et esquive élevés",
-    "High critical hit and evasion rates"
+    "High crit and evasion rates"
   ],
   [
     "Très grosse réserve de PS",
-    "Very large SP pool"
+    "High max SP"
   ],
   [
     "augmente les dégâts",
@@ -485,11 +485,11 @@
   ],
   [
     "augmente esquive et crit",
-    "increases evasion and crit"
+    "increases evasion and critical hit chance"
   ],
   [
     "augmente l'énergie",
-    "increases energy"
+    "increases max energy"
   ],
   [
     "Type :",
@@ -497,7 +497,7 @@
   ],
   [
     "Coca : dégâts + poison 2 tours + malus",
-    "Cola: damage + 2 turns of poison + debuff"
+    "Cola: damage, 2-turn poison, and a debuff of"
   ],
   [
     "Coca",
@@ -529,11 +529,11 @@
   ],
   [
     "CRITIQUE !",
-    "CRITICAL!"
+    "CRITICAL HIT!"
   ],
   [
     "Critique réel !",
-    "True critical!"
+    "CRITICAL HIT!"
   ],
   [
     "Victoire",
@@ -557,7 +557,7 @@
   ],
   [
     "Butin récupéré :",
-    "Loot obtained:"
+    "Loot acquired:"
   ],
   [
     "Aucun butin",
@@ -565,7 +565,7 @@
   ],
   [
     "Aucun butin intéressant cette fois.",
-    "No interesting loot this time."
+    "No worthwhile loot this time."
   ],
   [
     "Piège de gavage",
@@ -601,11 +601,11 @@
   ],
   [
     "Temps d'attente :",
-    "Waiting time:"
+    "Time remaining:"
   ],
   [
     "Vous vous reposez.",
-    "You are resting."
+    "Resting…"
   ],
   [
     "Montée de niveau !",
@@ -617,7 +617,7 @@
   ],
   [
     "Choisis 2 améliorations pour renforcer ton personnage.",
-    "Choose 2 upgrades to strengthen your character."
+    "Choose 2 stat upgrades for your character."
   ],
   [
     "Retire",
@@ -641,11 +641,11 @@
   ],
   [
     "Le coca continue d’agir :",
-    "The cola continues to take effect:"
+    "The cola effect continues:"
   ],
   [
     "L’effet de poison du coca se dissipe.",
-    "The cola's poison effect wears off."
+    "The cola poison wears off."
   ],
   [
     "Tes stats reviennent à la normale.",
@@ -653,7 +653,7 @@
   ],
   [
     "Tu encaisses une partie du choc grâce à ta défense.",
-    "You absorb part of the impact thanks to your defense."
+    "Your defense absorbs part of the damage."
   ],
   [
     "utilise",
@@ -661,7 +661,7 @@
   ],
   [
     "et te remplit de",
-    "and fills you with"
+    "and adds"
   ],
   [
     "Le coca t’empoisonne pour",
@@ -677,7 +677,7 @@
   ],
   [
     "Le poison de",
-    "The poison from"
+    "Poison from"
   ],
   [
     "inflige",
@@ -713,7 +713,7 @@
   ],
   [
     "Tu lances une attaque sur",
-    "You launch an attack on"
+    "You attack"
   ],
   [
     "et infliges",
@@ -733,11 +733,11 @@
   ],
   [
     "et tu encaisses mieux le prochain coup.",
-    "and absorb the next blow better."
+    "and take less damage from the next hit."
   ],
   [
     "rate sa cible !",
-    "misses its target!"
+    "misses!"
   ],
   [
     "est empoisonné pendant",
@@ -749,11 +749,11 @@
   ],
   [
     "subit un malus de",
-    "receives a debuff of"
+    "takes a debuff of"
   ],
   [
     "Tu te mets en position défensive. La satiété du prochain coup sera réduite.",
-    "You take a defensive stance. Satiety from the next blow will be reduced."
+    "You take a defensive stance, reducing the SP gained from the next hit."
   ],
   [
     "Tu esquives l’attaque de",
@@ -761,7 +761,7 @@
   ],
   [
     "te remplit de",
-    "fills you with"
+    "adds"
   ],
   [
     "passe niveau",
@@ -769,7 +769,7 @@
   ],
   [
     "Tu termines ton repos. Tes PS retombent à 0 et ton énergie est entièrement restaurée.",
-    "You finish resting. Your SP returns to 0 and your energy is fully restored."
+    "Rest complete. Your SP is reset to 0 and your energy is fully restored."
   ],
   [
     "Tu te reposes et",
@@ -777,7 +777,7 @@
   ],
   [
     "tu utilises",
-    "you use"
+    "use"
   ],
   [
     "mais cela n'a aucun effet.",
@@ -790,10 +790,6 @@
   [
     "Tu jettes",
     "You discard"
-  ],
-  [
-    " et ",
-    " and "
   ]
 ];
   const translations = new Map(pairs);
@@ -803,8 +799,21 @@
     .map(key => (letter.test(key[0]) ? '(?<![\\p{L}\\p{N}])' : '') + escapeRegex(key) +
       (letter.test(key[key.length - 1]) ? '(?![\\p{L}\\p{N}])' : ''));
   const expression = new RegExp(alternatives.join('|'), 'gu');
-  const translate = (raw, locale) => locale === 'en'
-    ? raw.replace(expression, match => translations.get(match)) : raw;
+  const translate = (raw, locale) => {
+    if (locale !== 'en') return raw;
+    // Translate short connectors only when they are standalone text nodes, not within a longer phrase.
+    const connector = {' et ':' and ', ' en ':' in ', ' à ':' to '};
+    if (Object.hasOwn(connector, raw)) return connector[raw];
+    // These are complete dynamic messages. Translate the monster names before composing natural English.
+    const stats = raw.match(/^Les stats de (.+) reviennent à la normale\.$/);
+    if (stats) return translate(stats[1], locale) + "'s stats return to normal.";
+    const dodge = raw.match(/^Tu esquives l’attaque de (.+) !$/);
+    if (dodge) return "You dodge " + translate(dodge[1], locale) + "'s attack!";
+    const poison = raw.match(/^Le poison de (.+) se dissipe\.$/);
+    if (poison) return translate(poison[1], locale) + "'s poison wears off.";
+    const result = raw.replace(expression, match => translations.get(match)).replace(/\s+([!?:])/g, '$1');
+    return raw.startsWith('tu utilises') ? 'You ' + result : result;
+  };
 
   const KEY = 'glouton_donjon_pc_language';
   if (!env.document) {
