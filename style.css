@@ -528,3 +528,15 @@ input[type="text"] {
   max-height: none;
   flex: 0 0 auto;
 }
+
+/* Language choice stays outside the scaled play area. */
+.language-gate[hidden], .language-switch[hidden] { display: none !important; }
+.language-gate { position: fixed; inset: 0; z-index: 9999; background: rgba(15, 17, 26, .92); display: grid; place-items: center; padding: 20px; }
+.language-card { max-width: 470px; width: min(100%, 470px); box-sizing: border-box; padding: 28px; border: 1px solid #536280; border-radius: 14px; background: #1b2030; color: #fff; text-align: center; box-shadow: 0 12px 40px #0008; }
+.language-card h2 { font-size: 1.25rem; line-height: 1.5; }
+.language-buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 20px; }
+.language-buttons button { flex: 1; min-width: 120px; }
+.language-switch { position: fixed; z-index: 2000; right: 12px; top: 12px; display: flex; gap: 4px; background: #1b2030; border: 1px solid #536280; border-radius: 7px; padding: 4px; }
+.language-switch button { font: inherit; font-size: 12px; padding: 5px 8px; border: 0; border-radius: 4px; background: transparent; color: #dfe6f5; cursor: pointer; }
+.language-switch button[aria-pressed="true"] { background: #dfe6f5; color: #1b2030; font-weight: bold; }
+.language-gate button:focus-visible, .language-switch button:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }

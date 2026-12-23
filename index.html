@@ -7,6 +7,19 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div id="language-gate" class="language-gate" role="dialog" aria-modal="true" aria-labelledby="language-heading">
+    <div class="language-card">
+      <h2 id="language-heading">Choisissez votre langue / Choose your language</h2>
+      <div class="language-buttons">
+        <button type="button" class="class-btn" data-language="fr" lang="fr">Français</button>
+        <button type="button" class="class-btn" data-language="en" lang="en">English</button>
+      </div>
+    </div>
+  </div>
+  <div id="language-switch" class="language-switch" role="group" aria-label="Langue du jeu" hidden>
+    <button type="button" data-language="fr" lang="fr" aria-pressed="true" aria-label="Français">FR</button>
+    <button type="button" data-language="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+  </div>
   <div id="game-wrapper">
     <div class="header">
       <h1>GLOUTON DONJON</h1>
@@ -213,5 +226,6 @@
   </div>
 
   <script src="script.js"></script>
+  <script src="i18n.js"></script>
 </body>
 </html>
